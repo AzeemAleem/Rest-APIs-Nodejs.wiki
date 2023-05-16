@@ -10,7 +10,7 @@ The following are the main endpoints available in the API:
 * PUT /auth/signup: Create a new user.
 * POST /auth/login: Login an existing user.
 
-### * /Feed
+### /Feed
 
 * GET /feed/posts: Retrieve a list of posts.
 * GET /feed/post/{id}: Retrieve a specific post by its ID.
